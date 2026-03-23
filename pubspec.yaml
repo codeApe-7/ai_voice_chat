@@ -1,0 +1,53 @@
+name: ai_voice_chat
+description: AI原生语聊Demo - 基于AI原生理念的安卓移动端语聊应用
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 状态管理
+  provider: ^6.1.1
+
+  # 网络请求
+  dio: ^5.4.0
+
+  # 本地存储
+  sqflite: ^2.3.2
+  path: ^1.9.0
+
+  # 音频录制
+  record: ^5.1.0
+
+  # 音频播放
+  audioplayers: ^6.0.0
+
+  # WebSocket (讯飞语音服务)
+  web_socket_channel: ^2.4.0
+
+  # 加密 (讯飞鉴权)
+  crypto: ^3.0.3
+
+  # 权限管理
+  permission_handler: ^11.3.0
+
+  # 路径工具
+  path_provider: ^2.1.2
+
+  # UUID 生成
+  uuid: ^4.3.3
+
+  # 网络状态监听
+  connectivity_plus: ^6.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
